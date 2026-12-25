@@ -2,7 +2,9 @@
 
 Ocean King: an unofficial PC port of Phantom Hourglass, bring your own ROM (Phantom Hourglass Remake)
 
-Introduction and starting island Mercay almost full completed.
+Introduction and starting island Mercay almost fully completed.
+
+The rest of the game is partly functionnal after Mercay's depart with Linebeck.
 
 Complete controller support.
 
